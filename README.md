@@ -16,4 +16,12 @@ Este es un repositorio publico que contiene todos los trabajos practico/experime
 | `APE 4` | Practica e instalación de tres lenguaje Java, Python, Node.js con un archivo HolaMundo por cada uno.  <br>
 | `APE 5` | Seudocodigo, diagrama de flujo y codificación en Java para calcular que nota minima se necesita en el certamen 3 para aprobar, teniendo en cuenta las notas del certamen 1, certamen 2 y laboratorio  <br>
 ### UNIDAD DOS  <br>
-| `APE 6` | Seudo  <br>
+| `APE 6` | Seudocódigo de una calculadora de nota final ponderada <br>
+| `APE 7` | Codificación del problema planteado en el APE 6 <br>
+| `APE 8` | Análisis y seudocódigo para leer coordenadas rectangulares y convertirlas a distancia y rumbo geográfico. <br>
+| `APE 9` | Implementación en JAVA y pruebas de escritorio del problema planteado en el APE 8 <br>
+| `APE 10` | Seudocódigo y codificación de un programa que registre varios clientes con múltiples productos y calcular el total individual y general <br>
+
+## Notas  <br>
+Todos los códigos están subidos y verificados <br>
+El repositorio mantiene visibilidad **pública** para su evaluación
